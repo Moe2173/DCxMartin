@@ -95,7 +95,7 @@ def plot_results(table, output, gene):
 
 
 def run(args):
-    output = Path(args.output or f'gdc_results/{args.project}_{args.gene}_{args.sample_type.replace(" ", "_")}')
+    output = Path(args.output or f'results/gdc/{args.project}_{args.gene}_{args.sample_type.replace(" ", "_")}')
     output.mkdir(parents=True, exist_ok=True)
     cache = output / 'rna_cache'
     cache.mkdir(exist_ok=True)

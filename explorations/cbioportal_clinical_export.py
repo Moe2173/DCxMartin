@@ -7,7 +7,7 @@ from openpyxl import Workbook
 BASE = "https://www.cbioportal.org/api"
 STUDY = "paad_tcga_pan_can_atlas_2018"
 MAX_PATIENTS = 5
-OUTPUT = Path(__file__).resolve().parents[1] / "cbioportal_clinical_sample.xlsx"
+OUTPUT = Path(__file__).resolve().parents[1] / "results" / "cbioportal_clinical_sample.xlsx"
 
 
 def get(path, **params):
