@@ -1,0 +1,104 @@
+# Genes to analyze (one official HGNC symbol per line; '#' starts a comment).
+# Read by correlation.py and mutations.py.
+#
+# Renamed from the lab spreadsheet to the official symbol cBioPortal uses:
+#   AT11A/AT11B/AT11C -> ATP11A/ATP11B/ATP11C (UniProt entry names)
+#   CDC50A/CDC50B     -> TMEM30A/TMEM30B
+#   XKR1              -> XK
+# Dropped as duplicates (aliases of a gene already listed):
+#   KIAA0188 = LPIN1; DAGK1, DAGK = DGKA; MBOAT5, OACT5 = LPCAT3
+
+# PS synthesis and metabolism
+PTDSS1
+PTDSS2
+PISD
+ABHD16A
+
+# Flippases (P4-ATPases) and their CDC50 subunits
+ATP11A
+ATP11B
+ATP11C
+TMEM30A
+TMEM30B
+ATP8A1
+ATP8A2
+ATP8B1
+ATP8B2
+ATP8B3
+ATP9A
+ATP9B
+ATP10A
+ATP10B
+ATP10D
+
+# Scramblases
+XK
+XKR4
+XKR5
+XKR6
+XKR7
+XKR8
+XKR9
+ANO3
+ANO4
+ANO5
+ANO6
+ANO7
+ANO8
+ANO9
+ANO10
+PLSCR1
+PLSCR2
+PLSCR3
+PLSCR4
+
+# PA / DAG / PC / PE metabolism
+LPIN1
+LPIN2
+LPIN3
+DGKA
+LPCAT3
+PLD1
+PLD2
+PCYT1A
+PCYT1B
+PCYT2
+PEMT
+
+# PS receptors, bridging ligands and probes
+TIMD4
+HAVCR1
+HAVCR2
+CD300A
+CD300LF
+STAB1
+STAB2
+ADGRB1
+CD36
+SCARF1
+GAS6
+PROS1
+MFGE8
+ANXA5
+ANXA1
+APOH
+MEGF10
+
+# Engulfment signaling
+ELMO1
+DOCK1
+RAC1
+
+# Apoptosis and eat-me / don't-eat-me signals
+BAX
+BAK1
+BCL2
+BID
+CD47
+CALR
+SIRPA
+
+# Notch pathway
+NOTCH1
+RBPJ
+MAML1

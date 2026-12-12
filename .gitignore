@@ -3,6 +3,7 @@
 venv/
 __pycache__/
 *.py[cod]
+*.egg-info/
 
 # Local configuration and credentials
 .env
@@ -11,14 +12,7 @@ __pycache__/
 .aws/
 
 # Downloaded data and generated analysis outputs
-correlation_output/
-gdc_results/
 data/raw/
 data/processed/
 results/
 *.xlsx
-/PTDSS1_SKCM_expression.csv
-/*.seg.txt
-
-# Temporary test directories
-/tmp*/

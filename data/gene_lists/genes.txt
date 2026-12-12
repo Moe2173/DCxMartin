@@ -1,0 +1,40 @@
+# Genes to analyze (one official HGNC symbol per line; '#' starts a comment).
+# Read by scripts/run_correlation.py and scripts/export_mutations.py.
+# The previous, longer list is saved in genes_all.txt.
+#
+# PI's list, renamed to the official symbol cBioPortal uses:
+#   CDC50A/CDC50B -> TMEM30A/TMEM30B
+#   DGKA/DGKZ     -> DGKA and DGKZ (two separate genes)
+# Left out:
+#   CDC50C (TMEM30C) is a pseudogene in humans (TMEM30CP), so cBioPortal has no data for it
+#   ABHD16B appeared twice in the list; it is listed once
+
+# PS synthesis and metabolism
+PTDSS1
+PTDSS2
+PISD
+ABHD16A
+ABHD16B
+
+# PA / DAG / PC metabolism
+LPIN1
+DGKA
+DGKZ
+LPCAT3
+PLD1
+
+# Flippase CDC50 subunits
+TMEM30A
+TMEM30B
+
+# Scramblases
+XKR2
+XKR3
+ANO1
+ANO2
+PLSCR1
+
+# Tumor suppressors
+NF2
+CHEK2
+SMARCB1
